@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #FFF8F2;
+  --color-brand-dark: #1A0A00;
+  --color-brand-primary: #E8185D;
+  --color-brand-secondary: #FFD166;
+  --color-brand-green: #2D6A4F;
+  --color-brand-light-pink: #FFD6E7;
+  --color-brand-white: #FFFFFF;
+
+  --font-display: "Playfair Display", serif;
+  --font-heading: "Syne", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-dark font-sans selection:bg-brand-primary selection:text-white;
+  }
+}
+
+@layer utilities {
+  .blob-shape {
+    border-radius: 40% 60% 60% 40% / 60% 30% 70% 40%;
+  }
+}
